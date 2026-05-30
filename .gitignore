@@ -1,13 +1,18 @@
-# Temp folder
-/tmp
+# Secrets
+.env
+.env.*
+!.env.example
+credentials.json
+service-account*.json
 
-# Ignore npm installed packages
-/node_modules
-jmeter.log
+# Supabase
+supabase/.temp/
+supabase/.branches/
 
-# Ignore coverage reports	
-/coverage	
-.idea
+# Deno
+.deno_cache/
 
-# Credentials
-credentials.yml
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
